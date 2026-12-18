@@ -1,7 +1,5 @@
 # Safety Stock Analysis for Make-to-Stock Products
 
-**Group 3:** Fernando Green, Tyler Hensel, Jacob Ramer, Elise Wallace · OSBA 620
-
 ## Aim
 
 Safety stock is the extra inventory a company holds to protect against unexpected spikes in demand while it waits for replenishment. Too little causes stockouts; too much ties up cash in inventory. This project calculates **safety stock by SKU** for **make-to-stock (MTS)** products, using about 712,000 inventory transactions.
@@ -15,12 +13,12 @@ where $z_{\alpha}$ is the z-score for the chosen service level, $\sigma_{d}$ is 
 ## Repository Structure
 
 ```
-├── README.md
 ├── data/
 │   ├── transaction_data.csv   Raw inventory transactions (711,662 rows, 9 columns)
 │   └── meta_data.csv          Description of each feature
 └── notebooks/
     └── safety_stock_analysis.ipynb   Full analysis, Steps 1–11
+├── README.md
 ```
 
 ## Data
